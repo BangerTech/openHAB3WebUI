@@ -1,3 +1,5 @@
+
+
 # openHAB3WebUI
 
 One of my favorite WebUI Page for openHAB3. It was initially created by Mike P and customized by Me. 
@@ -12,7 +14,7 @@ One of my favorite WebUI Page for openHAB3. It was initially created by Mike P a
 <img width="600" alt="Screenshot 2021-12-07 142146" src="https://user-images.githubusercontent.com/73241309/145036855-f8a7833c-ed32-4c41-938a-13906fd6e0ce.png">
 <img width="600" alt="Screenshot 2021-12-07 142222" src="https://user-images.githubusercontent.com/73241309/145036866-4210997c-9cb5-40f7-8f59-979d0f317c9b.png">
 
--Smarphone-
+-Smartphone-
 
 <img width="380" alt="Screenshot 2021-12-07 144001" src="https://user-images.githubusercontent.com/73241309/145039689-e7e437a8-f9da-44f1-86c0-4d96cc280759.png">
 <img width="380" alt="Screenshot 2021-12-07 144021" src="https://user-images.githubusercontent.com/73241309/145039702-b6d068a0-aae9-4a46-a07d-74e895d1e1c6.png">
@@ -95,8 +97,3 @@ Netzwerk Popup:
 Alle Batterien: 
    - Widgets: 
         - oh-gauge-card
-          
-          
-
-
-
